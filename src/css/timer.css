@@ -1,0 +1,86 @@
+.timer-page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 32px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  max-width: 640px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+#datetime-picker {
+  font: inherit;
+  font-size: 16px;
+  padding: 8px 16px;
+  width: 272px;
+  border: 1px solid #808080;
+  border-radius: 4px;
+  outline: none;
+  color: #2e2f42;
+  transition: border-color 250ms ease;
+}
+
+#datetime-picker:hover,
+#datetime-picker:focus {
+  border-color: #000000;
+}
+
+#datetime-picker:disabled {
+  background-color: #f6f6f6;
+  cursor: not-allowed;
+}
+
+[data-start] {
+  font: inherit;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #4e75ff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 24px;
+  cursor: pointer;
+  transition: background-color 250ms ease;
+}
+
+[data-start]:hover:not(:disabled),
+[data-start]:focus:not(:disabled) {
+  background-color: #6b8cff;
+}
+
+[data-start]:disabled {
+  background-color: #cfcfcf;
+  cursor: not-allowed;
+}
+
+.timer {
+  display: flex;
+  gap: 24px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 64px;
+}
+
+.value {
+  font-size: 40px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #2e2f42;
+}
+
+.label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #808080;
+}
